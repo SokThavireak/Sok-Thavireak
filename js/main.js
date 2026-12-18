@@ -468,6 +468,8 @@ function openProjectModal(projectId) {
     if (botBtn) {
         if (project.botUrl) {
             botBtn.href = project.botUrl;
+            const botLabelEl = document.getElementById('modal-bot-label');
+            if (botLabelEl) botLabelEl.textContent = project.botLabel || 'Telegram Bot';
             botBtn.style.display = 'inline-flex';
         } else {
             botBtn.style.display = 'none';

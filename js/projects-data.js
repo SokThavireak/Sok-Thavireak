@@ -15,6 +15,8 @@ const projectsData = {
         liveBtnClass: 'bg-purple-600 hover:bg-purple-700 text-white',
         liveUrl: 'https://sushi-store-mzcy.onrender.com',
         githubUrl: 'https://github.com/anhahseven/sushi-store',
+        botUrl: 'https://t.me/sushi_store_bot',
+        botLabel: 'Sushi Bot',
         description: 'An end-to-end restaurant web platform and cashier point-of-sale system built with React, Express, and PostgreSQL. Features real-time menu browsing, cart management, Google OAuth & local login with role-based access, Cloudinary image uploads, and ABA PayWay QR payment integration.',
         features: [
             { icon: '💳', title: 'Cashier POS & PayWay Integration', desc: 'Dedicated point-of-sale interface featuring operator tracking, instant dish search, cart calculation, and ABA PayWay checkout integration.' },
@@ -95,6 +97,7 @@ const projectsData = {
         liveUrl: 'https://hr-system-one-hazel.vercel.app/',
         githubUrl: 'https://github.com/anhahseven/HR_System',
         botUrl: 'https://t.me/hrms_fictional_demo_bot',
+        botLabel: 'HR Bot',
         description: 'A complete human resource management system featuring a Spring Boot 3 REST API and a React SPA. Includes automated payroll calculations (overtime, taxes, bonuses), multi-step leave request approvals, attendance clock-in logging, and role-based access control with JWT.',
         features: [
             { icon: '🛡️', title: 'Spring Security & Stateless JWT', desc: 'Cryptographically signed JWT token authentication with role-based route guarding for Admin, HR Viewer, and Employee.' },
