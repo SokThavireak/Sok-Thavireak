@@ -464,6 +464,16 @@ function openProjectModal(projectId) {
         }
     }
 
+    const botBtn = document.getElementById('modal-bot-btn');
+    if (botBtn) {
+        if (project.botUrl) {
+            botBtn.href = project.botUrl;
+            botBtn.style.display = 'inline-flex';
+        } else {
+            botBtn.style.display = 'none';
+        }
+    }
+
     // Gallery handling
     const galleryContainer = document.getElementById('gallery-container');
     const noGalleryMsg = document.getElementById('no-gallery-message');

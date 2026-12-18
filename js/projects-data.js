@@ -94,6 +94,7 @@ const projectsData = {
         liveBtnClass: 'bg-blue-600 hover:bg-blue-700 text-white',
         liveUrl: 'https://hr-system-one-hazel.vercel.app/',
         githubUrl: 'https://github.com/anhahseven/HR_System',
+        botUrl: 'https://t.me/hrms_fictional_demo_bot',
         description: 'A complete human resource management system featuring a Spring Boot 3 REST API and a React SPA. Includes automated payroll calculations (overtime, taxes, bonuses), multi-step leave request approvals, attendance clock-in logging, and role-based access control with JWT.',
         features: [
             { icon: '🛡️', title: 'Spring Security & Stateless JWT', desc: 'Cryptographically signed JWT token authentication with role-based route guarding for Admin, HR Viewer, and Employee.' },
