@@ -541,6 +541,52 @@ const projectsData = {
                 { domain: 'Repository', details: 'github.com/SokThavireak/book_marks_bot' }
             ]
         },
-        images: []
+        images: [
+            ['library', 'Bookmark library', 'Browse 15 sample links by topic, source and tag.'],
+            ['dark', 'Dark mode', 'Switch the dashboard to a dark background while keeping category colors visible.'],
+            ['add', 'Add a bookmark', 'Enter a URL and title, then choose a suggested folder or use automatic filing.'],
+            ['preview', 'Website preview', 'Read a page summary without leaving the library.'],
+            ['video', 'Video preview controls', 'The second page includes a five-second preview control for a saved video.'],
+            ['folder', 'Topic folders', 'Browse the Development folder and its React and CSS subfolders.'],
+            ['search', 'Search results', 'Find saved links containing “design”.'],
+            ['favorites', 'Favorites', 'See starred bookmarks together.'],
+            ['recent', 'Recently added', 'Review the latest additions in date order.'],
+            ['inbox', 'Uncategorized links', 'Find bookmarks that still need a folder.'],
+            ['list', 'List view', 'Scan the same library in a single column.'],
+            ['category', 'Category filter', 'Limit the library to the Design folder.'],
+            ['platform', 'Platform filter', 'Show only links saved from GitHub.'],
+            ['tags', 'Tag filter and sorting', 'Browse reference links in alphabetical order.'],
+            ['menu', 'Bookmark actions', 'Open or copy a link, edit its details, change its category or remove it.'],
+            ['edit', 'Edit a bookmark', 'Update the title, category, tags and notes in one place.'],
+            ['analysis', 'Reanalyze a bookmark', 'Review a sample category recommendation and the reason for it.'],
+            ['delete', 'Delete confirmation', 'Check the bookmark title before confirming removal.'],
+            ['create', 'Create a category', 'Define a topic with a name, description and keywords.'],
+            ['subfolder', 'New subfolder', 'Choose a parent folder for a more specific topic.'],
+            ['move', 'Move a folder', 'Change the parent of an existing folder.'],
+            ['tag', 'Create a tag', 'Add a reusable label to the library.'],
+            ['settings', 'Account settings', 'Manage appearance, folder suggestions, recommendation history and sign-out.'],
+            ['suggestions', 'Folder suggestions', 'Review a proposed folder and its matching bookmark count.'],
+            ['km', 'Khmer interface', 'View the library with Khmer navigation and labels.'],
+            ['zh', 'Chinese interface', 'View the library with Chinese navigation and labels.'],
+            ['phone', 'Mobile library', 'Scroll through the full dashboard on a narrow screen.'],
+            ['navigation', 'Mobile navigation', 'Open the sidebar to reach library views, topics, tags and settings.'],
+            ['phone-add', 'Mobile bookmark editor', 'Save a new link from a phone.'],
+            ['phone-favorites', 'Mobile favorites', 'Browse starred links in a single column.'],
+            ['empty', 'No search results', 'See the guidance shown when a query finds no matches.'],
+            ['welcome', 'Empty library', 'See the dashboard before saving a first link.'],
+            ['desktop', 'Desktop sign-in', 'Choose a language and sign in to Smart Bookmark.'],
+            ['mobile', 'Mobile sign-in', 'Access the same account form on a phone.'],
+            ['signup', 'Telegram sign-up', 'Follow the instructions to request an account through Telegram.'],
+            ['setup', 'Account setup', 'Choose a username and confirm a password after receiving a setup link.'],
+            ['demo', 'Demo sign-in', 'Open the sample library from a demo link.'],
+            ['telegram-menu.jpg', 'Telegram bot — Welcome menu & languages', 'Interactive /start menu in @ThavireakBookmarkBot with one-tap dashboard launch, bookmarks, categories, tags, and English, Khmer, and Chinese language buttons.'],
+            ['telegram-filing.jpg', 'Telegram bot — Smart link filing & duplicate check', 'Forwarding a YouTube link detects existing saved bookmarks under Information Technology / Artificial Intelligence with inline folder, tag, and reanalyze actions.'],
+            ['telegram-reanalyze.jpg', 'Telegram bot — Topic reanalysis & folder suggestions', 'Reanalyze a bookmark directly in Telegram to get keyword-matched folder suggestions, one-tap accept, and inline tag toggles (#AI, #Tutorial).'],
+            ['telegram-miniapp.png', 'Telegram Mini App — All bookmarks dashboard', 'Open the Smart Bookmark Mini App inside Telegram to browse total bookmarks, categories, favorites, uncategorized links, and filter by category, platform, or tag.'],
+        ].map(([file, title, desc], index) => ({
+            src: `img/bookmarksbot/${file.includes('.') ? file : `${file}.png`}`,
+            title: `${String(index + 1).padStart(2, '0')}. ${title}`,
+            desc
+        }))
     }
 };
