@@ -500,5 +500,47 @@ const projectsData = {
                 desc: 'Streamlined onboarding interface for commercial clients and agency partners to create an account and manage photo shoot bookings.'
             }
         ]
+    },
+    'bookmarks-bot': {
+        title: 'Bookmark Bot & Web Manager',
+        badge: 'Telegram Bot & Web Dashboard',
+        domain: 'bookmarksbot-alpha.vercel.app',
+        accentGradient: 'from-sky-500 via-blue-500 to-indigo-600',
+        badgeClass: 'bg-sky-100 text-sky-800 border border-sky-200 font-semibold',
+        counterClass: 'bg-sky-100 text-sky-800 border border-sky-200',
+        themeAccent: '#0284c7',
+        themeGlow: 'rgba(2, 132, 199, 0.45)',
+        liveBtnClass: 'bg-sky-600 hover:bg-sky-700 text-white',
+        liveUrl: 'https://bookmarksbot-alpha.vercel.app/',
+        githubUrl: 'https://github.com/SokThavireak/book_marks_bot',
+        botUrl: 'https://t.me/ThavireakBookmarkBot',
+        botLabel: 'Bookmark Bot',
+        description: 'A personal bookmarking platform pairing a Telegram Bot (@ThavireakBookmarkBot) with a responsive web dashboard deployed on Vercel. Capture links straight from Telegram chats, organize them with tags and categories, and search your saved library from any browser.',
+        features: [
+            { icon: '🤖', title: 'Instant Telegram Link Capture', desc: 'Send or forward any URL to @ThavireakBookmarkBot to save it immediately with automatic metadata extraction.' },
+            { icon: '🔖', title: 'Web Bookmark Dashboard', desc: 'Clean, responsive web interface hosted on Vercel for browsing, filtering, and managing saved bookmarks.' },
+            { icon: '🏷️', title: 'Tagging & Smart Organization', desc: 'Categorize links by topic and tags so articles, tools, and references stay easy to retrieve.' },
+            { icon: '🔍', title: 'Fast Search & Sync', desc: 'Real-time synchronization between Telegram bot commands and the web application for seamless cross-device access.' }
+        ],
+        techStack: ['Telegram Bot API', 'Web App', 'Vercel', 'REST API', 'JavaScript', 'Responsive UI'],
+        arch: {
+            headline: 'Bot-First Bookmarking & Web Sync Architecture',
+            subtext: 'Dual-interface productivity system connecting Telegram Bot webhooks/commands with a centralized bookmark store and Vercel-hosted web client.',
+            pipeline: [
+                { icon: '💬', step: '01. Telegram Input', title: 'Telegram Bot Interface', desc: 'Users send or forward URLs and commands directly to @ThavireakBookmarkBot from mobile or desktop.' },
+                { icon: '🔗', step: '02. Link Parser', title: 'URL & Metadata Processor', desc: 'Validates incoming links, extracts page titles/descriptions, and attaches user tags.' },
+                { icon: '⚡', step: '03. API Layer', title: 'Bookmark REST Service', desc: 'Handles CRUD operations, search queries, and tag filtering shared by both the bot and web app.' },
+                { icon: '🗄️', step: '04. Persistence', title: 'Synced Bookmark Store', desc: 'Stores bookmark records, timestamps, categories, and user associations reliably.' },
+                { icon: '🖥️', step: '05. Web Client', title: 'Vercel Web Dashboard', desc: 'Fast web frontend at bookmarksbot-alpha.vercel.app for visual browsing, search, and cleanup.' },
+                { icon: '🚀', step: '06. Deployment', title: 'Cloud Hosting & Webhook', desc: 'Automated production deployment on Vercel with always-on Telegram bot responsiveness.' }
+            ],
+            specs: [
+                { domain: 'System Topology', details: 'Telegram Bot + Synced Web Application (Vercel)' },
+                { domain: 'Telegram Bot', details: 't.me/ThavireakBookmarkBot' },
+                { domain: 'Web Interface', details: 'bookmarksbot-alpha.vercel.app' },
+                { domain: 'Repository', details: 'github.com/SokThavireak/book_marks_bot' }
+            ]
+        },
+        images: []
     }
 };
