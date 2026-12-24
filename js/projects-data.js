@@ -94,7 +94,7 @@ const projectsData = {
         themeAccent: '#2563eb',
         themeGlow: 'rgba(37, 99, 235, 0.45)',
         liveBtnClass: 'bg-blue-600 hover:bg-blue-700 text-white',
-        liveUrl: 'https://hr-system-one-hazel.vercel.app/',
+        liveUrl: 'https://hr-system-pon4.vercel.app/',
         githubUrl: 'https://github.com/SokThavireak/HR-system',
         botUrl: 'https://t.me/hrms_fictional_demo_bot',
         botLabel: 'HR Bot',

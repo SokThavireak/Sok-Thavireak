@@ -293,7 +293,7 @@ window.PORTFOLIO_SECTIONS_DATA['projects'] = `
                                         </svg>
                                         GitHub
                                     </a>
-                                    <a href="https://hr-system-one-hazel.vercel.app/" target="_blank" rel="noopener noreferrer"
+                                    <a href="https://hr-system-pon4.vercel.app/" target="_blank" rel="noopener noreferrer"
                                         class="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2.5 rounded-full transition-all hover:scale-105 shadow-2xs flex items-center gap-1.5 font-medium">
                                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
