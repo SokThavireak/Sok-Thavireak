@@ -190,6 +190,66 @@ const projectsData = {
                 src: 'img/HR/user/{68031D0E-291A-4419-A4CD-BF204A98316C}.png',
                 title: '13. Employee Portal — Employee Profile & Benefit Allocations',
                 desc: 'Individual employee dossier displaying contract details, base compensation, standard work hours, and visual entitlement progress bars for annual, sick, and special leave.'
+            },
+            {
+                src: 'img/HR/mobile UI/01_login.png',
+                title: '14. Mobile App UI — Employee Sign-In',
+                desc: 'Mobile authentication screen enabling employees to sign in securely to their personal HRMS workspace on the go.'
+            },
+            {
+                src: 'img/HR/mobile UI/02_presence_before.png',
+                title: '15. Mobile App UI — Presence & Pre-Shift Check-In',
+                desc: 'Mobile presence home screen before starting a shift, showing daily schedule status and one-tap clock-in controls.'
+            },
+            {
+                src: 'img/HR/mobile UI/03_presence_active.png',
+                title: '16. Mobile App UI — Active Shift & Live Presence Tracking',
+                desc: 'Real-time active shift indicator tracking elapsed work duration, check-in timestamp, and clock-out action.'
+            },
+            {
+                src: 'img/HR/mobile UI/04_presence_completed.png',
+                title: '17. Mobile App UI — Completed Shift Summary',
+                desc: 'Post-shift presence confirmation summarizing total hours logged and verified attendance status for the day.'
+            },
+            {
+                src: 'img/HR/mobile UI/05_attendance_receipt.png',
+                title: '18. Mobile App UI — Digital Attendance Receipt',
+                desc: 'Structured attendance confirmation receipt recording punch-in/out times, verification details, and daily record ID.'
+            },
+            {
+                src: 'img/HR/mobile UI/06_history.png',
+                title: '19. Mobile App UI — Attendance History Log',
+                desc: 'Chronological mobile attendance timeline allowing staff to review past clock-in/out records and worked hours.'
+            },
+            {
+                src: 'img/HR/mobile UI/07_requests.png',
+                title: '20. Mobile App UI — Leave & Request Tracker',
+                desc: 'Mobile requests view listing submitted leave applications with live approval statuses and supervisor updates.'
+            },
+            {
+                src: 'img/HR/mobile UI/08_new_request.png',
+                title: '21. Mobile App UI — Submit New Leave Request',
+                desc: 'Streamlined mobile form for selecting leave type, date range, and submitting time-off requests directly from a phone.'
+            },
+            {
+                src: 'img/HR/mobile UI/09_settings.png',
+                title: '22. Mobile App UI — Account & Preferences Settings',
+                desc: 'Mobile settings panel for managing employee account preferences, security controls, and session management.'
+            },
+            {
+                src: 'img/HR/mobile UI/10_notifications.png',
+                title: '23. Mobile App UI — Notifications Center',
+                desc: 'In-app notification feed delivering real-time alerts for leave approvals, attendance reminders, and HR announcements.'
+            },
+            {
+                src: 'img/HR/mobile UI/11_verify_password.png',
+                title: '24. Mobile App UI — Password Verification Check',
+                desc: 'Security confirmation dialog requiring password re-verification before sensitive account or credential updates.'
+            },
+            {
+                src: 'img/HR/mobile UI/12_report_issue.png',
+                title: '25. Mobile App UI — Report Attendance or App Issue',
+                desc: 'Built-in issue reporting form enabling employees to flag attendance discrepancies or technical issues directly to HR/IT.'
             }
         ]
     },
