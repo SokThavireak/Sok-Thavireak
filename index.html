@@ -189,21 +189,21 @@
     <header
         class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b-2 border-wire-900 transition-colors duration-300 shadow-xs"
         id="main-nav">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 sm:h-24 py-3 flex items-center justify-between">
-            <div class="flex items-center gap-3">
-                <a href="#about" class="flex items-center gap-2 group">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 md:h-24 py-2 sm:py-3 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+                <a href="#about" class="flex items-center gap-2 group shrink-0">
                     <div
-                        class="w-8 h-8 border-2 border-wire-900 bg-wire-100 flex items-center justify-center font-mono font-black text-sm group-hover:bg-yellow-300 transition-colors shadow-[2px_2px_0px_#18181b]">
+                        class="w-8 h-8 border-2 border-wire-900 bg-wire-100 flex items-center justify-center font-mono font-black text-sm group-hover:bg-yellow-300 transition-colors shadow-[2px_2px_0px_#18181b] shrink-0">
                         ST
                     </div>
-                    <span class="font-display font-extrabold text-xl tracking-tight text-heading-primary">
+                    <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-heading-primary whitespace-nowrap">
                         Sok Thavireak<span class="text-xs align-super font-mono text-zinc-500 font-normal">™</span>
                     </span>
                 </a>
 
-                <div class="hidden sm:flex items-center gap-2 ml-3">
+                <div class="hidden md:flex items-center gap-2 ml-3">
                     <span
-                        class="tag-badge text-[10px] font-mono font-bold uppercase tracking-wider bg-zinc-100 text-zinc-700 px-2.5 py-1 rounded border border-zinc-900">
+                        class="tag-badge text-[10px] font-mono font-bold uppercase tracking-wider bg-zinc-100 text-zinc-700 px-2.5 py-1 rounded border border-zinc-900 whitespace-nowrap">
                         ⚡ Full-Stack &amp; Systems
                     </span>
                 </div>
@@ -219,9 +219,9 @@
                 <a href="#contact" class="hover:text-blue-600 transition-colors py-1 text-body-primary">05. Connect</a>
             </nav>
 
-            <div class="flex items-center gap-3">
+            <div class="hidden md:flex items-center gap-3">
                 <a href="THAVIREAK SOK (Website Developer).pdf" target="_blank"
-                    class="px-3.5 py-2 rounded-lg text-xs font-mono font-bold bg-white hover:bg-zinc-100 text-zinc-800 border-2 border-wire-900 shadow-[2px_2px_0px_#18181b] transition-all flex items-center gap-1.5">
+                    class="px-3.5 py-2 rounded-lg text-xs font-mono font-bold bg-white hover:bg-zinc-100 text-zinc-800 border-2 border-wire-900 shadow-[2px_2px_0px_#18181b] transition-all flex items-center gap-1.5 whitespace-nowrap">
                     <svg class="w-4 h-4 text-zinc-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                             d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -229,8 +229,79 @@
                     <span>Resume (PDF)</span>
                 </a>
             </div>
+
+            <!-- Mobile Sub-Navbar Toggle Button -->
+            <button type="button" id="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-sub-nav"
+                aria-label="Toggle navigation menu"
+                class="md:hidden px-3 py-2 rounded-lg bg-white hover:bg-zinc-100 text-wire-900 border-2 border-wire-900 shadow-[2px_2px_0px_#18181b] flex items-center gap-1.5 font-mono text-xs font-bold cursor-pointer">
+                <svg id="mobile-nav-icon-open" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"
+                        d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+                <svg id="mobile-nav-icon-close" class="w-4 h-4 hidden" fill="none" stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"
+                        d="M6 18L18 6M6 6l12 12" />
+                </svg>
+                <span>Menu</span>
+            </button>
+        </div>
+
+        <!-- Mobile Sub-Navbar (Visible on Small Screens when toggled) -->
+        <div id="mobile-sub-nav" class="hidden md:hidden border-t-2 border-wire-900 bg-white/98 px-4 py-4 space-y-3">
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-wire-200">
+                <span
+                    class="tag-badge text-[10px] font-mono font-bold uppercase tracking-wider bg-zinc-100 text-zinc-700 px-2.5 py-1 rounded border border-zinc-900">
+                    ⚡ Full-Stack &amp; Systems
+                </span>
+                <a href="THAVIREAK SOK (Website Developer).pdf" target="_blank"
+                    class="px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-white hover:bg-zinc-100 text-zinc-800 border-2 border-wire-900 shadow-[2px_2px_0px_#18181b] transition-all flex items-center gap-1.5 whitespace-nowrap">
+                    <svg class="w-3.5 h-3.5 text-zinc-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    <span>Resume (PDF)</span>
+                </a>
+            </div>
+
+            <nav class="grid grid-cols-2 gap-2 font-mono text-xs uppercase tracking-wider font-semibold">
+                <a href="#about"
+                    class="mobile-nav-link px-3 py-2 rounded-lg border border-wire-200 bg-wire-50 hover:border-wire-900 hover:bg-yellow-100/70 transition-colors text-body-primary">01.
+                    About</a>
+                <a href="#expertise"
+                    class="mobile-nav-link px-3 py-2 rounded-lg border border-wire-200 bg-wire-50 hover:border-wire-900 hover:bg-yellow-100/70 transition-colors text-body-primary">02.
+                    Stack</a>
+                <a href="#projects"
+                    class="mobile-nav-link px-3 py-2 rounded-lg border border-wire-200 bg-wire-50 hover:border-wire-900 hover:bg-yellow-100/70 transition-colors text-body-primary">03.
+                    Projects</a>
+                <a href="#experience"
+                    class="mobile-nav-link px-3 py-2 rounded-lg border border-wire-200 bg-wire-50 hover:border-wire-900 hover:bg-yellow-100/70 transition-colors text-body-primary">04.
+                    History</a>
+                <a href="#contact"
+                    class="mobile-nav-link col-span-2 px-3 py-2 rounded-lg border border-wire-200 bg-wire-50 hover:border-wire-900 hover:bg-yellow-100/70 transition-colors text-body-primary text-center">05.
+                    Connect</a>
+            </nav>
         </div>
     </header>
+    <script>
+        (function () {
+            const toggleBtn = document.getElementById('mobile-nav-toggle');
+            const subNav = document.getElementById('mobile-sub-nav');
+            const iconOpen = document.getElementById('mobile-nav-icon-open');
+            const iconClose = document.getElementById('mobile-nav-icon-close');
+            if (!toggleBtn || !subNav) return;
+            const setOpen = (open) => {
+                subNav.classList.toggle('hidden', !open);
+                toggleBtn.setAttribute('aria-expanded', String(open));
+                if (iconOpen) iconOpen.classList.toggle('hidden', open);
+                if (iconClose) iconClose.classList.toggle('hidden', !open);
+            };
+            toggleBtn.addEventListener('click', () => setOpen(subNav.classList.contains('hidden')));
+            subNav.querySelectorAll('.mobile-nav-link').forEach((link) => {
+                link.addEventListener('click', () => setOpen(false));
+            });
+        })();
+    </script>
 
     <!-- SECTION 1: HERO & ABOUT -->
     <section id="about" class="relative pt-12 pb-20 sm:pt-20 sm:pb-32 px-4 sm:px-6 max-w-7xl mx-auto">
