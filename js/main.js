@@ -476,6 +476,18 @@ function openProjectModal(projectId) {
         }
     }
 
+    const mobileBtn = document.getElementById('modal-mobile-btn');
+    if (mobileBtn) {
+        if (project.mobileUrl) {
+            mobileBtn.href = project.mobileUrl;
+            const mobileLabelEl = document.getElementById('modal-mobile-label');
+            if (mobileLabelEl) mobileLabelEl.textContent = project.mobileLabel || 'Mobile PWA';
+            mobileBtn.style.display = 'inline-flex';
+        } else {
+            mobileBtn.style.display = 'none';
+        }
+    }
+
     // Gallery handling
     const galleryContainer = document.getElementById('gallery-container');
     const noGalleryMsg = document.getElementById('no-gallery-message');
