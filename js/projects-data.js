@@ -48,22 +48,22 @@ const projectsData = {
         },
         images: [
             {
-                src: 'img/sushi-store-mu.vercel.app_ (1).png',
+                src: 'img/sushi-store-mu.vercel.app_ (1).webp',
                 title: '01. Storefront Landing & Brand Hero',
                 desc: 'Hero introduction featuring high-resolution photography, brand tagline "ALWAYS FRESH", quick navigation bar, and instant theme toggling.'
             },
             {
-                src: 'img/sushi-store-mu.vercel.app_menu.png',
+                src: 'img/sushi-store-mu.vercel.app_menu.webp',
                 title: '02. Interactive Menu & Nigiri Catalog',
                 desc: 'Dynamic catalog with real-time search, category filter pills (Nigiri, Sashimi, Special Rolls, Appetizers), and one-click add-to-cart functionality.'
             },
             {
-                src: 'img/sushi-store-mu.vercel.app_about.png',
+                src: 'img/sushi-store-mu.vercel.app_about.webp',
                 title: '03. Brand Story & Executive Chef Showcase',
                 desc: 'Engaging "Experience the Soul of Japan" section highlighting 5-star Hotel Executive Chef Kenji Nakamura and verified customer satisfaction ratings.'
             },
             {
-                src: 'img/sushi-store-mu.vercel.app_offers.png',
+                src: 'img/sushi-store-mu.vercel.app_offers.webp',
                 title: '04. Weekly Deals & Promotional Offers',
                 desc: 'Promotional marketing module showing "50% OFF Second Set" offers, hot deals, and automatic percentage discount tags.'
             },
@@ -520,7 +520,7 @@ const projectsData = {
         },
         images: [
             {
-                src: 'img/pop-commercial-photograph/localhost_3000_.png',
+                src: 'img/pop-commercial-photograph/localhost_3000_.webp',
                 title: '01. Studio Homepage & Commercial Showcase',
                 desc: 'Editorial studio landing page showcasing high-fashion commercial campaigns, creative direction services, and featured production portfolios.'
             },
@@ -659,24 +659,24 @@ const projectsData = {
             ['mobile/09_onboarding_hobbies.png', 'Mobile App UI — Onboarding Interests & Hobbies', 'Interactive interest picker for auto-generating relevant starter folders and tags.'],
             ['mobile/10_onboarding_favorites.png', 'Mobile App UI — Onboarding Favorite Platforms', 'Select frequently used platforms and content sources for smarter link classification.'],
             ['mobile/11_premium_offer.png', 'Mobile App UI — Premium Plan Overview', 'Feature comparison and subscription offer screen highlighting pro bookmarking tools.'],
-            ['mobile/12_library_folders_3d.png', 'Mobile App UI — 3D Folder Library View', 'Interactive 3D folder grid showcasing organized bookmark collections with item counts.'],
-            ['mobile/13_library_folder_hover_peek.png', 'Mobile App UI — Folder Peek Preview', 'Interactive folder hover/peek animation previewing saved links inside a folder before opening.'],
-            ['mobile/14_library_recent_paginated.png', 'Mobile App UI — Recent Bookmarks (Paginated)', 'Paginated feed of recently saved bookmarks with platform indicators and quick access.'],
-            ['mobile/15_library_pinned.png', 'Mobile App UI — Pinned Bookmarks', 'Dedicated view for pinned and priority links kept at the top of the library.'],
-            ['mobile/16_library_search.png', 'Mobile App UI — Instant Mobile Search', 'Fast mobile search across titles, URLs, folders, and tags with live filtering.'],
+            ['mobile/12_library_folders_3d.webp', 'Mobile App UI — 3D Folder Library View', 'Interactive 3D folder grid showcasing organized bookmark collections with item counts.'],
+            ['mobile/13_library_folder_hover_peek.webp', 'Mobile App UI — Folder Peek Preview', 'Interactive folder hover/peek animation previewing saved links inside a folder before opening.'],
+            ['mobile/14_library_recent_paginated.webp', 'Mobile App UI — Recent Bookmarks (Paginated)', 'Paginated feed of recently saved bookmarks with platform indicators and quick access.'],
+            ['mobile/15_library_pinned.webp', 'Mobile App UI — Pinned Bookmarks', 'Dedicated view for pinned and priority links kept at the top of the library.'],
+            ['mobile/16_library_search.webp', 'Mobile App UI — Instant Mobile Search', 'Fast mobile search across titles, URLs, folders, and tags with live filtering.'],
             ['mobile/17_folder_detail.png', 'Mobile App UI — Folder Detail View', 'Inside a topic folder displaying categorized bookmarks, subfolders, and sorting controls.'],
             ['mobile/18_folder_hold_selection_dock.png', 'Mobile App UI — Multi-Select Action Dock', 'Long-press multi-selection mode with a floating bottom dock for batch moving, sharing, or deleting links.'],
-            ['mobile/19_bookmark_detail_preview.png', 'Mobile App UI — Bookmark Detail & Preview', 'Rich bookmark detail sheet showing link preview, notes, folder assignment, and tags.'],
-            ['mobile/20_read_later_tab.png', 'Mobile App UI — Read Later Queue', 'Focused reading queue tab for revisiting saved articles and videos in quiet focus.'],
-            ['mobile/21_tools_tab.png', 'Mobile App UI — Productivity Tools Hub', 'Central tools tab providing quick actions for saving links, batch imports, folders, reminders, and sharing.'],
-            ['mobile/22_tool_save_link.png', 'Mobile App UI — Save Link Tool', 'Quick mobile form to paste a URL, assign a folder, and add tags in seconds.'],
-            ['mobile/23_tool_batch_save.png', 'Mobile App UI — Batch Save Multiple Links', 'Bulk URL importer allowing users to save and auto-categorize multiple links at once.'],
-            ['mobile/24_tool_new_folder.png', 'Mobile App UI — Create New Folder', 'Custom folder creator with topic name, icon/color styling, and parent folder selection.'],
-            ['mobile/25_tool_reminders_list.png', 'Mobile App UI — Bookmark Reminders List', 'Scheduled revisit reminders helping users follow up on saved articles and tasks.'],
-            ['mobile/26_tool_reminder_editor.png', 'Mobile App UI — Reminder Editor', 'Date and time picker for scheduling custom follow-up notifications on any bookmark.'],
-            ['mobile/27_tool_share_selected.png', 'Mobile App UI — Share Selected Bookmarks', 'Export and share curated sets of selected bookmarks cleanly from mobile.'],
-            ['mobile/28_settings_tab.png', 'Mobile App UI — Account & App Settings', 'Mobile settings tab managing profile, theme, language, notifications, and sync preferences.'],
-            ['mobile/29_settings_logout.png', 'Mobile App UI — Sign-Out Confirmation', 'Clean sign-out confirmation dialog protecting active user sessions.'],
+            ['mobile/19_bookmark_detail_preview.webp', 'Mobile App UI — Bookmark Detail & Preview', 'Rich bookmark detail sheet showing link preview, notes, folder assignment, and tags.'],
+            ['mobile/20_read_later_tab.webp', 'Mobile App UI — Read Later Queue', 'Focused reading queue tab for revisiting saved articles and videos in quiet focus.'],
+            ['mobile/21_tools_tab.webp', 'Mobile App UI — Productivity Tools Hub', 'Central tools tab providing quick actions for saving links, batch imports, folders, reminders, and sharing.'],
+            ['mobile/22_tool_save_link.webp', 'Mobile App UI — Save Link Tool', 'Quick mobile form to paste a URL, assign a folder, and add tags in seconds.'],
+            ['mobile/23_tool_batch_save.webp', 'Mobile App UI — Batch Save Multiple Links', 'Bulk URL importer allowing users to save and auto-categorize multiple links at once.'],
+            ['mobile/24_tool_new_folder.webp', 'Mobile App UI — Create New Folder', 'Custom folder creator with topic name, icon/color styling, and parent folder selection.'],
+            ['mobile/25_tool_reminders_list.webp', 'Mobile App UI — Bookmark Reminders List', 'Scheduled revisit reminders helping users follow up on saved articles and tasks.'],
+            ['mobile/26_tool_reminder_editor.webp', 'Mobile App UI — Reminder Editor', 'Date and time picker for scheduling custom follow-up notifications on any bookmark.'],
+            ['mobile/27_tool_share_selected.webp', 'Mobile App UI — Share Selected Bookmarks', 'Export and share curated sets of selected bookmarks cleanly from mobile.'],
+            ['mobile/28_settings_tab.webp', 'Mobile App UI — Account & App Settings', 'Mobile settings tab managing profile, theme, language, notifications, and sync preferences.'],
+            ['mobile/29_settings_logout.webp', 'Mobile App UI — Sign-Out Confirmation', 'Clean sign-out confirmation dialog protecting active user sessions.'],
         ].map(([file, title, desc], index) => ({
             src: `img/bookmarksbot/${file.includes('.') ? file : `${file}.png`}`,
             title: `${String(index + 1).padStart(2, '0')}. ${title}`,

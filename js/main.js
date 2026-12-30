@@ -180,6 +180,11 @@ function initSliderHoverListeners() {
     }
 }
 
+// Prevent mobile browsers from restoring stale scroll position to the bottom on reload
+if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+}
+
 // Master initializer executed after all modular HTML sections are injected
 function initPortfolioAfterSectionsLoaded() {
     initScrollReveal();
@@ -187,14 +192,9 @@ function initPortfolioAfterSectionsLoaded() {
     initSliderHoverListeners();
     activateNavLinks();
 
-    // If page was loaded with a URL hash (e.g. #projects or #contact), smoothly scroll to it now
-    if (window.location.hash) {
-        const target = document.querySelector(window.location.hash);
-        if (target) {
-            setTimeout(() => {
-                target.scrollIntoView({ behavior: 'smooth' });
-            }, 100);
-        }
+    // Always start cleanly at the top on fresh page load (unless explicitly navigated with a hash)
+    if (!window.location.hash) {
+        window.scrollTo({ top: 0, behavior: 'instant' });
     }
 }
 
