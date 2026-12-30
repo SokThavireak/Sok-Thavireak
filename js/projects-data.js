@@ -577,6 +577,8 @@ const projectsData = {
         botLabel: 'Bookmark Bot',
         mobileUrl: 'https://bookmarksbot-alpha.vercel.app/mobile/',
         mobileLabel: 'Mobile PWA',
+        apkUrl: 'https://drive.google.com/file/d/1t9ntcExMIY6jYLo2k8I2TzbRmXbVSj5H/view?usp=sharing',
+        apkLabel: 'Android APK',
         description: 'A personal bookmarking platform pairing a Telegram Bot (@ThavireakBookmarkBot) with a responsive web dashboard deployed on Vercel. Capture links straight from Telegram chats, organize them with tags and categories, and search your saved library from any browser.',
         features: [
             { icon: '🤖', title: 'Instant Telegram Link Capture', desc: 'Send or forward any URL to @ThavireakBookmarkBot to save it immediately with automatic metadata extraction.' },
@@ -584,7 +586,7 @@ const projectsData = {
             { icon: '🏷️', title: 'Tagging & Smart Organization', desc: 'Categorize links by topic and tags so articles, tools, and references stay easy to retrieve.' },
             { icon: '🔍', title: 'Fast Search & Sync', desc: 'Real-time synchronization between Telegram bot commands and the web application for seamless cross-device access.' }
         ],
-        techStack: ['Telegram Bot API', 'Mobile PWA', 'Web App', 'Vercel', 'REST API', 'JavaScript', 'Responsive UI'],
+        techStack: ['Telegram Bot API', 'Mobile PWA', 'Android APK', 'Web App', 'Vercel', 'REST API', 'JavaScript', 'Responsive UI'],
         arch: {
             headline: 'Bot-First Bookmarking & Web Sync Architecture',
             subtext: 'Dual-interface productivity system connecting Telegram Bot webhooks/commands with a centralized bookmark store and Vercel-hosted web client.',
@@ -601,6 +603,7 @@ const projectsData = {
                 { domain: 'Telegram Bot', details: 't.me/ThavireakBookmarkBot' },
                 { domain: 'Web Interface', details: 'bookmarksbot-alpha.vercel.app' },
                 { domain: 'Mobile PWA', details: 'bookmarksbot-alpha.vercel.app/mobile/' },
+                { domain: 'Android APK', details: 'Direct APK download via Google Drive' },
                 { domain: 'Repository', details: 'github.com/SokThavireak/book_marks_bot' }
             ]
         },

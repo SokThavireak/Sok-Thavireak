@@ -488,6 +488,18 @@ function openProjectModal(projectId) {
         }
     }
 
+    const apkBtn = document.getElementById('modal-apk-btn');
+    if (apkBtn) {
+        if (project.apkUrl) {
+            apkBtn.href = project.apkUrl;
+            const apkLabelEl = document.getElementById('modal-apk-label');
+            if (apkLabelEl) apkLabelEl.textContent = project.apkLabel || 'Android APK';
+            apkBtn.style.display = 'inline-flex';
+        } else {
+            apkBtn.style.display = 'none';
+        }
+    }
+
     // Gallery handling
     const galleryContainer = document.getElementById('gallery-container');
     const noGalleryMsg = document.getElementById('no-gallery-message');
